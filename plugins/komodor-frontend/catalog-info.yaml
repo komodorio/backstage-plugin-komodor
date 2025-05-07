@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: komodor-frontend
+  title: Komodor Frontend Plugin
+  description: Adds service and health risks data to any Kubernetes-backed entity using the Kubernetes plugin.
+  tags:
+    - kubernetes
+    - fleet-management
+    - komodor
+  annotations:
+    backstage.io/source-location: url:https://github.com/komodorio/backstage-plugin-komodor-frontend
+spec:
+  type: backstage-frontend-plugin
+  owner: komodor/rnd
+  lifecycle: experimental
