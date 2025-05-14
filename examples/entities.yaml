@@ -44,7 +44,6 @@ apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: komo-demo
-  description: Komo Demo
   annotations:
     backstage.io/kubernetes-id: komodor-demo
 spec:
