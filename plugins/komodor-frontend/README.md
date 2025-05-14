@@ -92,34 +92,6 @@ A **Komodor** tab should now be visible on your entity pages, displaying service
 
 Example: The Komodor tab for a **Deployment** named `payments-service` in the `production` cluster, showing a **Health Risk: CrashLoopBackOff incidents.**
 
-**Screenshot Placeholder:**
-`/docs/screenshots/komodor-tab-payments-service-production.png`
-
----
-
-## Development Notes
-
-### Running the example app
-
-This plugin is integrated into the example app within the repository. To test:
-
-```bash
-yarn start
-```
-
-Then open [http://localhost:3000/komodor](http://localhost:3000/komodor) in your browser.
-
-### Serving the plugin in isolation
-
-For faster development iterations, serve the plugin standalone:
-
-```bash
-cd packages/plugin-komodor
-yarn start
-```
-
-This provides hot reloads and quicker feedback during development. The setup is documented in the [`/dev`](./dev) directory. This mode is intended for local development only.
-
 ---
 
 ## Testing & Troubleshooting
