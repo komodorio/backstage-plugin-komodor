@@ -80,7 +80,7 @@ import { KomodorPage } from "@komodorio/backstage-plugin-komodor-frontend";
 
 ### 6. Verify setup
 
-A **Komodor** tab should now be visible on your entity pages, displaying service and health data. For assistance, contact [yotam@komodor.io](mailto:yotam@komodor.io).
+A **Komodor** tab should now be visible on your entity pages, displaying service and health data.
 
 ---
 
