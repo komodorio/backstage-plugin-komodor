@@ -2,8 +2,6 @@
 
 This is the **Komodor** plugin for Backstage.
 
-*The plugin was generated using the Backstage CLI.*
-
 The Komodor plugin integrates Komodor’s Kubernetes service health and risk data directly into Backstage entity pages. It currently provides:
 
 * **Services:** Kubernetes workloads fetched from Komodor and displayed within Backstage.
@@ -18,7 +16,7 @@ This plugin has been developed and tested with the following dependencies:
 * Backstage: `1.38.0`
 * Node.js: `LTS/Iron (v20)`
 * Yarn: `4.4.1`
-* Backstage Kubernetes plugins:
+* [Backstage Kubernetes plugins](https://backstage.io/docs/features/kubernetes/installation):
 
   * `@backstage/plugin-kubernetes-common: ^0.9.4`
   * `@backstage/plugin-kubernetes-react: ^0.5.5`
@@ -103,7 +101,6 @@ We plan to expand this section with common troubleshooting steps. Possible topic
 * **API key issues:** Check that the `KOMODOR_API_KEY` environment variable is set correctly and has the necessary permissions.
 * **Proxy misconfigurations:** Confirm that the `/komodor` proxy endpoint is properly defined in your `app-config.yaml`.
 * **Kubernetes plugin dependency:** Verify that the Kubernetes plugin is functional, as Komodor depends on it.
-* **Network errors:** Use browser developer tools to check network requests and console errors for debugging.
 
 ---
 
