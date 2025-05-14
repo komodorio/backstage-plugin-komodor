@@ -15,10 +15,4 @@ metadata:
 spec:
   type: team
   children: []
----
-apiVersion: backstage.io/v1alpha1
-kind: User
-metadata:
-  name: TomDaTree
-spec:
-  memberOf: [guests]
+

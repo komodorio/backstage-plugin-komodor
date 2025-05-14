@@ -19,14 +19,12 @@ To successfully run the app, you’ll need to set the following environment vari
 
 | Name                   | Description                                                                                                        |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| `GITHUB_CLIENT_ID`     | GitHub OAuth client ID for authentication ([Docs](https://backstage.io/docs/getting-started/config/authentication#setting-up-a-github-integration))                         |
-| `GITHUB_CLIENT_SECRET` | GitHub OAuth client secret ([Docs](https://backstage.io/docs/getting-started/config/authentication#setting-up-a-github-integration))                                        |
 | `K8S_CLUSTER_TOKEN`    | Kubernetes cluster service account token ([Docs](https://backstage.io/docs/features/kubernetes/configuration))                  |
 | `KOMODOR_API_KEY`      | Komodor API key for fetching workload data ([Docs](https://help.komodor.com/hc/en-us/articles/22434108566674-Using-the-Komodor-API))               |
 
 The variables are mostly used in the `app-config.yaml` file. Make sure their names matches between the environment and the file.
 
-> 💡 **Note:** These values are required to authenticate with GitHub, connect to your Kubernetes cluster, and fetch data from Komodor.
+> 💡 **Note:** These values are required to connect to your Kubernetes cluster and fetch data from Komodor.
 
 ## Komodor Frontend Plugin
 
