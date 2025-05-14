@@ -84,23 +84,9 @@ A **Komodor** tab should now be visible on your entity pages, displaying service
 
 ---
 
-## Screenshots
+## Overview
 
-*Coming soon.*
-
-Example: The Komodor tab for a **Deployment** named `payments-service` in the `production` cluster, showing a **Health Risk: CrashLoopBackOff incidents.**
-
----
-
-## Testing & Troubleshooting
-
-*TBD*
-
-We plan to expand this section with common troubleshooting steps. Possible topics:
-
-* **API key issues:** Check that the `KOMODOR_API_KEY` environment variable is set correctly and has the necessary permissions.
-* **Proxy misconfigurations:** Confirm that the `/komodor` proxy endpoint is properly defined in your `app-config.yaml`.
-* **Kubernetes plugin dependency:** Verify that the Kubernetes plugin is functional, as Komodor depends on it.
+<img src="doc/example.png" alt="Komodor tab example"/>
 
 ---
 
@@ -108,4 +94,5 @@ We plan to expand this section with common troubleshooting steps. Possible topic
 
 We plan to evolve the Komodor plugin based on user feedback. A key upcoming feature:
 
-* **Root Cause Analysis (Klaudia):** Integration with Komodor’s AI-powered investigation tool to automatically analyze incidents, logs, and manifests, surfacing the likely root cause and actionable resolution steps directly within Backstage.
+* **Root Cause Analysis using Klaudia:** Integration with Komodor’s AI-powered investigation tool to automatically analyze incidents, logs, and manifests, surfacing the likely root cause and actionable resolution steps directly within Backstage.
+* **Cost optimization:** get cost usage & spend analysis within Backstage for K8s workloads to actively optimize costs using Komodor
