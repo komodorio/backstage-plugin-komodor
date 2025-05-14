@@ -108,4 +108,4 @@ We plan to expand this section with common troubleshooting steps. Possible topic
 
 We plan to evolve the Komodor plugin based on user feedback. A key upcoming feature:
 
-* **Root Cause Analysis (Claudia):** Integration with Komodor’s AI-powered investigation tool to automatically analyze incidents, logs, and manifests, surfacing the likely root cause and actionable resolution steps directly within Backstage.
+* **Root Cause Analysis (Klaudia):** Integration with Komodor’s AI-powered investigation tool to automatically analyze incidents, logs, and manifests, surfacing the likely root cause and actionable resolution steps directly within Backstage.
