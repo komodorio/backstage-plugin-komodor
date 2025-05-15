@@ -1,5 +1,5 @@
 ---
-'@komodorio/backstage-plugin-komodor-frontend': major
+'@komodor/backstage-plugin-komodor-frontend': major
 ---
 
 Initial

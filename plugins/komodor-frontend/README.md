@@ -66,7 +66,7 @@ Add the following:
 
 ```tsx
 import { isKubernetesAvailable } from '@backstage/plugin-kubernetes'; // Kubernetes dependency
-import { KomodorPage } from "@komodorio/backstage-plugin-komodor-frontend";
+import { KomodorPage } from "@komodor/backstage-plugin-komodor-frontend";
 
 // Inside your serviceEntityPage routes:
 <EntityLayout.Route path="/komodor" title="Komodor" if={isKubernetesAvailable}>

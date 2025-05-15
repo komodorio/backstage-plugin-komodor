@@ -57,7 +57,7 @@ import {
   EntityKubernetesContent,
   isKubernetesAvailable,
 } from '@backstage/plugin-kubernetes';
-import { KomodorPage } from "@komodorio/backstage-plugin-komodor-frontend";
+import { KomodorPage } from "@komodor/backstage-plugin-komodor-frontend";
 
 const techdocsContent = (
   <EntityTechdocsContent>
