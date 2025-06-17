@@ -29,8 +29,8 @@ Refer to [Backstage’s documentation](https://backstage.io/docs/getting-started
 
 ### 1. Install the plugin
 
-* **Recommended (once published):** Add the plugin using `yarn add`.
-* **For now:** Clone this repository and run `yarn install` to set up dependencies locally.
+* **Recommended:** Add the plugin using `yarn -cwd packages/app add @komodor/backstage-plugin-komodor-frontend`.
+* **Otherwise:** You may clone this repository and run `yarn install` to set up dependencies locally.
 
 ### 2. Obtain your Komodor API key
 
